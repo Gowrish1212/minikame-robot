@@ -1,0 +1,6 @@
+# Build & cache files
+build/
+*.hex
+*.bin
+*.elf
+.vscode/
