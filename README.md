@@ -8,15 +8,13 @@ An 8-DOF (Degrees of Freedom) bio-mimetic quadruped robot powered by an ESP32 mi
 
 ### Fully Assembled Robot
 <p align="center">
-  <img src="assets/7.jpg" alt="MiniKame Assembled" width="500"/>
+  <img src="assets/7.jpg" alt="MiniKame Assembled" width="320"/>
 </p>
 
 ### Hardware Wiring & Bench Calibration
 | ESP32 Soldered Pinout & Power Rail | Bench Calibration with PCA9685 & 8 Servos |
 | :---: | :---: |
-| <img src="assets/2.jpg" alt="ESP32 Wiring" width="380"/> | <img src="assets/3.jpg" alt="Bench Testing Setup" width="380"/> |
-
----
+| <img src="assets/2.jpg" alt="ESP32 Wiring" width="260"/> | <img src="assets/3.jpg" alt="Bench Testing Setup" width="260"/> |
 
 ## 📌 Project Overview
 * **Oscillator Gait Engine:** Bio-mimetic trigonometric sine-wave locomotion coordinating hip and knee servos for continuous trot and turn gaits.
