@@ -4,12 +4,23 @@ An 8-DOF (Degrees of Freedom) bio-mimetic quadruped robot powered by an ESP32 mi
 
 ---
 
-## 📸 Hardware Build & Testing
 
 ### Fully Assembled Robot
 <p align="center">
   <img src="assets/7.jpg" alt="MiniKame Assembled" width="320"/>
 </p>
+
+### 🎥 Robot Walking Demo
+
+
+
+
+
+https://github.com/user-attachments/assets/d7328595-4447-4fab-aca0-8f50aa0448e1
+
+
+
+
 
 ### Hardware Wiring & Bench Calibration
 | ESP32 Soldered Pinout & Power Rail | Bench Calibration with PCA9685 & 8 Servos |
