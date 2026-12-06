@@ -10,15 +10,10 @@ An 8-DOF (Degrees of Freedom) bio-mimetic quadruped robot powered by an ESP32 mi
   <img src="assets/7.jpg" alt="MiniKame Assembled" width="320"/>
 </p>
 
+
 ### 🎥 Robot Walking Demo
-
-
-
-
-
-https://github.com/user-attachments/assets/d7328595-4447-4fab-aca0-8f50aa0448e1
-
-
+[![Watch MiniKame Walking Demo](assets/7.jpg)](https://youtu.be/YOUR_VIDEO_ID)
+> *Click the image above to watch the robot walking demo video.*
 
 
 
